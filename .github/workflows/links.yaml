@@ -16,7 +16,7 @@ jobs:
     timeout-minutes: 2
     steps:
       # yamllint disable-line rule:line-length
-      - uses: paddyroddy/.github/actions/links@83e4318ccc66b10ceda3c829fca47a15b380b14d # v0
+      - uses: paddyroddy/.github/actions/links@0be862c684f646aa15158b7a328da450534dd0de # v0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           lychee-args:
