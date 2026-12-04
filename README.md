@@ -14,29 +14,29 @@ I'm Paddy, a Senior Research Software Engineer at Advanced Research Computing
 
 #### 👷 Explore My Current Projects
 
-- [UCL-MIRSG/.github](https://github.com/UCL-MIRSG/.github) - Default files for all repositories
-  (2 days ago)
+- [paddyroddy/paddyroddy.github.io](https://github.com/paddyroddy/paddyroddy.github.io) - Personal website
+  (1 day ago)
 - [glass-dev/glass](https://github.com/glass-dev/glass) - Generator for Large Scale Structure
-  (2 days ago)
+  (3 days ago)
 - [UCL-ARC/python-tooling](https://github.com/UCL-ARC/python-tooling) - Python package template for new research software projects
-  (2 days ago)
+  (3 days ago)
 - [astro-informatics/sleplet](https://github.com/astro-informatics/sleplet) - Slepian Scale-Discretised Wavelets in Python
-  (2 days ago)
-- [UCL-MIRSG/azure-mail](https://github.com/UCL-MIRSG/azure-mail) - A Python package for sending emails in Office 365 via an Azure app
-  (2 days ago)
+  (3 days ago)
+- [UCL-MIRSG/.github](https://github.com/UCL-MIRSG/.github) - Default files for all repositories
+  (3 days ago)
 
 #### 🔨 My Recent Pull Requests
 
 - [Disable link checking from status checks](https://github.com/UCL-MIRSG/.github/pull/246) on [UCL-MIRSG/.github](https://github.com/UCL-MIRSG/.github)
-  (2 days ago)
-- [Rename `gitHub` to `github`](https://github.com/paddyroddy/talks/pull/194) on [paddyroddy/talks](https://github.com/paddyroddy/talks)
   (3 days ago)
+- [Rename `gitHub` to `github`](https://github.com/paddyroddy/talks/pull/194) on [paddyroddy/talks](https://github.com/paddyroddy/talks)
+  (4 days ago)
 - [Remove actionlint hook from mirsg-hooks.yaml](https://github.com/UCL-MIRSG/.github/pull/243) on [UCL-MIRSG/.github](https://github.com/UCL-MIRSG/.github)
   (1 week ago)
 - [Remove actionlint hook](https://github.com/paddyroddy/.github/pull/415) on [paddyroddy/.github](https://github.com/paddyroddy/.github)
   (1 week ago)
 - [Add dockerfile extension to auto install settings](https://github.com/paddyroddy/dotfiles/pull/158) on [paddyroddy/dotfiles](https://github.com/paddyroddy/dotfiles)
-  (1 week ago)
+  (2 weeks ago)
 
 #### ⭐ Recent Stars
 
