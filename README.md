@@ -14,28 +14,28 @@ I'm Paddy, a Senior Research Software Engineer at Advanced Research Computing
 
 #### 👷 Explore My Current Projects
 
+- [paddyroddy/phd-thesis](https://github.com/paddyroddy/phd-thesis) - Slepian Wavelets for the Analysis of Incomplete Manifolds
+  (today)
 - [paddyroddy/paddyroddy.github.io](https://github.com/paddyroddy/paddyroddy.github.io) - Personal website
-  (3 days ago)
-- [glass-dev/glass](https://github.com/glass-dev/glass) - Generator for Large Scale Structure
-  (5 days ago)
-- [UCL-ARC/python-tooling](https://github.com/UCL-ARC/python-tooling) - Python package template for new research software projects
-  (5 days ago)
+  (1 day ago)
 - [astro-informatics/sleplet](https://github.com/astro-informatics/sleplet) - Slepian Scale-Discretised Wavelets in Python
-  (5 days ago)
-- [UCL-MIRSG/.github](https://github.com/UCL-MIRSG/.github) - Default files for all repositories
-  (5 days ago)
+  (6 days ago)
+- [UCL-MIRSG/azure-mail](https://github.com/UCL-MIRSG/azure-mail) - A Python package for sending emails in Office 365 via an Azure app
+  (6 days ago)
+- [UCL-ARC/python-tooling](https://github.com/UCL-ARC/python-tooling) - Python package template for new research software projects
+  (6 days ago)
 
 #### 🔨 My Recent Pull Requests
 
+- [Update marathon PB](https://github.com/paddyroddy/paddyroddy.github.io/pull/175) on [paddyroddy/paddyroddy.github.io](https://github.com/paddyroddy/paddyroddy.github.io)
+  (1 day ago)
 - [Disable link checking from status checks](https://github.com/UCL-MIRSG/.github/pull/246) on [UCL-MIRSG/.github](https://github.com/UCL-MIRSG/.github)
-  (5 days ago)
-- [Rename `gitHub` to `github`](https://github.com/paddyroddy/talks/pull/194) on [paddyroddy/talks](https://github.com/paddyroddy/talks)
   (6 days ago)
-- [Remove actionlint hook from mirsg-hooks.yaml](https://github.com/UCL-MIRSG/.github/pull/243) on [UCL-MIRSG/.github](https://github.com/UCL-MIRSG/.github)
+- [Rename `gitHub` to `github`](https://github.com/paddyroddy/talks/pull/194) on [paddyroddy/talks](https://github.com/paddyroddy/talks)
   (1 week ago)
-- [Remove actionlint hook](https://github.com/paddyroddy/.github/pull/415) on [paddyroddy/.github](https://github.com/paddyroddy/.github)
+- [Remove actionlint hook from mirsg-hooks.yaml](https://github.com/UCL-MIRSG/.github/pull/243) on [UCL-MIRSG/.github](https://github.com/UCL-MIRSG/.github)
   (2 weeks ago)
-- [Add dockerfile extension to auto install settings](https://github.com/paddyroddy/dotfiles/pull/158) on [paddyroddy/dotfiles](https://github.com/paddyroddy/dotfiles)
+- [Remove actionlint hook](https://github.com/paddyroddy/.github/pull/415) on [paddyroddy/.github](https://github.com/paddyroddy/.github)
   (2 weeks ago)
 
 #### ⭐ Recent Stars
