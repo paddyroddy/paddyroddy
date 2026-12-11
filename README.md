@@ -14,34 +14,34 @@ I'm Paddy, a Senior Research Software Engineer at Advanced Research Computing
 
 #### 👷 Explore My Current Projects
 
-- [paddyroddy/phd-thesis](https://github.com/paddyroddy/phd-thesis) - Slepian Wavelets for the Analysis of Incomplete Manifolds
-  (1 day ago)
-- [paddyroddy/paddyroddy.github.io](https://github.com/paddyroddy/paddyroddy.github.io) - Personal website
+- [paddyroddy/posters](https://github.com/paddyroddy/posters) - A series of posters I&#39;ve presented
   (2 days ago)
-- [astro-informatics/sleplet](https://github.com/astro-informatics/sleplet) - Slepian Scale-Discretised Wavelets in Python
-  (1 week ago)
-- [UCL-MIRSG/azure-mail](https://github.com/UCL-MIRSG/azure-mail) - A Python package for sending emails in Office 365 via an Azure app
-  (1 week ago)
-- [UCL-ARC/python-tooling](https://github.com/UCL-ARC/python-tooling) - Python package template for new research software projects
-  (1 week ago)
+- [paddyroddy/.github](https://github.com/paddyroddy/.github) - Default files for all repositories
+  (2 days ago)
+- [paddyroddy/talks](https://github.com/paddyroddy/talks) - A series of talks I&#39;ve given
+  (2 days ago)
+- [paddyroddy/dotfiles](https://github.com/paddyroddy/dotfiles) - My dotfiles
+  (2 days ago)
+- [paddyroddy/python-template](https://github.com/paddyroddy/python-template) - Template for python development
+  (2 days ago)
 
 #### 🔨 My Recent Pull Requests
 
-- [Update marathon PB](https://github.com/paddyroddy/paddyroddy.github.io/pull/175) on [paddyroddy/paddyroddy.github.io](https://github.com/paddyroddy/paddyroddy.github.io)
+- [Remove `pull_request_target`](https://github.com/paddyroddy/adr-tree-surgery-website/pull/123) on [paddyroddy/adr-tree-surgery-website](https://github.com/paddyroddy/adr-tree-surgery-website)
   (2 days ago)
-- [Disable link checking from status checks](https://github.com/UCL-MIRSG/.github/pull/246) on [UCL-MIRSG/.github](https://github.com/UCL-MIRSG/.github)
-  (1 week ago)
-- [Rename `gitHub` to `github`](https://github.com/paddyroddy/talks/pull/194) on [paddyroddy/talks](https://github.com/paddyroddy/talks)
-  (1 week ago)
-- [Remove actionlint hook from mirsg-hooks.yaml](https://github.com/UCL-MIRSG/.github/pull/243) on [UCL-MIRSG/.github](https://github.com/UCL-MIRSG/.github)
-  (2 weeks ago)
-- [Remove actionlint hook](https://github.com/paddyroddy/.github/pull/415) on [paddyroddy/.github](https://github.com/paddyroddy/.github)
-  (2 weeks ago)
+- [Remove `pull_request_target`](https://github.com/paddyroddy/posters/pull/39) on [paddyroddy/posters](https://github.com/paddyroddy/posters)
+  (2 days ago)
+- [Remove `pull_request_target`](https://github.com/paddyroddy/python-template/pull/219) on [paddyroddy/python-template](https://github.com/paddyroddy/python-template)
+  (2 days ago)
+- [Remove `pull_request_target`](https://github.com/paddyroddy/blog/pull/32) on [paddyroddy/blog](https://github.com/paddyroddy/blog)
+  (2 days ago)
+- [Remove `pull_request_target`](https://github.com/paddyroddy/talks/pull/195) on [paddyroddy/talks](https://github.com/paddyroddy/talks)
+  (2 days ago)
 
 #### ⭐ Recent Stars
 
 - [devvmhq/devvm](https://github.com/devvmhq/devvm) - One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding
-  (1 week ago)
+  (2 weeks ago)
 - [yoshiko-pg/difit](https://github.com/yoshiko-pg/difit) - A lightweight command-line tool that spins up a local web server to display Git commit diffs in a GitHub-like Files changed view
   (2 weeks ago)
 - [guarinogabriel/Mac-CLI](https://github.com/guarinogabriel/Mac-CLI) -  macOS command line tool for developers – The ultimate tool to manage your Mac. It provides a huge set of command line commands that automatize the usage of your Mac.
@@ -49,4 +49,4 @@ I'm Paddy, a Senior Research Software Engineer at Advanced Research Computing
 - [remenoscodes/git-native-issue](https://github.com/remenoscodes/git-native-issue) - Distributed issue tracking embedded in Git — track issues locally, sync anywhere, no server required
   (1 month ago)
 - [UKGovernmentBEIS/inspect_ai](https://github.com/UKGovernmentBEIS/inspect_ai) - Inspect: A framework for large language model evaluations
-  (1 month ago)
+  (2 months ago)
